@@ -29,7 +29,6 @@
     <Route path="/chat/:chatId/:character" element={<ChatPage />} />
     <Route path="/writing" element={<WritingPage />} />
     <Route path="/edit/:chatId" element={<EditPage />} />
-
     <Route path="/comments" element={<Comments />} />
     <Route path="/hashtags" element={<Hashtags />} />
     <Route path="/hashtag/:id" element={<HashtagDetail />} />
